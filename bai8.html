@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function processArrays(arr1, arr2) {
+            if (!Array.isArray(arr1) || !Array.isArray(arr2)) {
+                return "Invalid input";
+            }
+            
+            return arr1.concat(arr2).sort();
+        }
+
+        console.log(processArrays([1,2,3,7,8], [4,5,6], 3));
+        console.log(processArrays(['a','b','e','f'], ['c','d'], 2));
+    </script>
+</body>
+</html>

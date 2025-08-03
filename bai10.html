@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function groupByFirstChar(...strings) {
+            return strings.reduce((acc, str) => {
+                const key = str[0];
+                acc[key] = acc[key] || [];
+                acc[key].push(str);
+                return acc;
+            }, {});
+        }
+
+        console.log(groupByFirstChar('eat', 'tea', 'tan', 'ate', 'nat', 'bat'));
+    </script>
+</body>
+</html>
